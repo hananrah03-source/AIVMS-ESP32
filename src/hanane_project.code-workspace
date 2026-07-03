@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../Desktop/hanane_project"
+		},
+		{
+			"name": "esp32_sender",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
